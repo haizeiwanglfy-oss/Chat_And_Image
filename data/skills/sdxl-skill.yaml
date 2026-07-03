@@ -1,0 +1,7 @@
+meta:
+  id: sdxl-skill
+  name: SDXL Prompt 专家
+  description: 将自然语言转为 SDXL 英文 tag prompt
+  filename: example-sdxl-prompt.md
+  created_at: "2026-01-01T00:00:00+00:00"
+  updated_at: "2026-01-01T00:00:00+00:00"

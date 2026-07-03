@@ -1,0 +1,11 @@
+[
+  {
+    "id": "local",
+    "name": "Local ComfyUI",
+    "type": "local",
+    "base_url": "http://127.0.0.1:8188",
+    "api_key": null,
+    "headers": {},
+    "enabled": true
+  }
+]

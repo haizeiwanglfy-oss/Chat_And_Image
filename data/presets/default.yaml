@@ -1,0 +1,22 @@
+meta:
+  id: default
+  name: 默认预设
+  description: 通用聊天 + 生图预设
+  created_at: "2026-01-01T00:00:00+00:00"
+  updated_at: "2026-01-01T00:00:00+00:00"
+llm:
+  provider: openai
+  model: gpt-4o-mini
+  api_key: null
+  base_url: null
+  temperature: 0.7
+  max_tokens: null
+skill_ids:
+  - sdxl-skill
+comfyui_backend_id: local
+default_workflow_id: null
+allowed_workflow_ids: []
+workflow_overrides: {}
+system_prompt_extra: |
+  你是一个多功能 AI 助手。当用户需要生成或编辑图片时，使用提供的 ComfyUI 工作流工具。
+  只修改工具 schema 中暴露的参数。

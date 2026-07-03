@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+backend/.env
+.env
+.env.*
+
+# User / runtime data (production uses %APPDATA%\ChatAndImage\)
+data/uploads/*
+!data/uploads/.gitkeep
+data/app.db
+data/app.log
+data/workflows/
+data/*.png
+data/*.jpg
+
+# Build artifacts
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+backend/dist/
+backend/build/
+backend/static/
+backend/seed_data/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
